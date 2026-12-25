@@ -1,0 +1,33 @@
+.button {
+  display: inline-block;
+  padding: 0.85rem 1.75rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.3s var(--ease), background-color 0.3s, color 0.3s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.solid {
+  background: var(--green);
+  color: var(--white);
+}
+
+.solid:hover {
+  background: var(--white);
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.outline {
+  border-color: currentColor;
+}
+
+.outline:hover {
+  background: var(--white);
+  color: var(--ink);
+}

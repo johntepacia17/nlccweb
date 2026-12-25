@@ -1,0 +1,26 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: 2rem;
+}
+
+.moment {
+  margin: 0;
+}
+
+.frame {
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+  border-radius: 4px;
+}
+
+.frame img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  transition: transform 1s var(--ease);
+}
+
+.moment:hover img {
+  transform: scale(1.06);
+}

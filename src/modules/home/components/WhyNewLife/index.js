@@ -1,0 +1,1 @@
+export { WhyNewLife } from './WhyNewLife';

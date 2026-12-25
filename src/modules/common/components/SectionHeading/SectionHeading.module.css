@@ -1,0 +1,9 @@
+.eyebrow {
+  margin-bottom: 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  /* Dark sections override this. */
+  color: var(--eyebrow-color, var(--green));
+}

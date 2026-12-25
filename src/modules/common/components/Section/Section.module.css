@@ -1,0 +1,23 @@
+.section {
+  padding-block: var(--section-space);
+}
+
+.light {
+  background: var(--white);
+}
+
+.tint {
+  background: var(--tint);
+}
+
+.dark {
+  background: var(--ink);
+  color: var(--white);
+  --eyebrow-color: color-mix(in srgb, var(--white) 75%, transparent);
+}
+
+.heading {
+  max-width: 40rem;
+  margin-bottom: 3rem;
+}
+

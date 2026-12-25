@@ -1,0 +1,1 @@
+export { BeliefsPreview } from './BeliefsPreview';

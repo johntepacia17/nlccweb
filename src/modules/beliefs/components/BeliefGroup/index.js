@@ -1,0 +1,1 @@
+export { BeliefGroup } from './BeliefGroup';

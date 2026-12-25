@@ -1,0 +1,7 @@
+/* Full-bleed: place it between sections, not inside a container. */
+.map {
+  display: block;
+  width: 100%;
+  height: clamp(20rem, 60vh, 32rem);
+  border: 0;
+}
