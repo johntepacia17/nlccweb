@@ -43,7 +43,7 @@ its own folder with its styles and tests.
 ## Hosting
 
 The site uses client-side routing. The host must serve `index.html` for unknown paths, or a direct
-visit to `/beliefs` will fail. On Netlify, add `public/_redirects` containing `/* /index.html 200`.
+visit to `/beliefs` will fail. `vercel.json` handles this on Vercel.
 
 ## Before launch
 
