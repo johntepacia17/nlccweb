@@ -16,6 +16,7 @@ export default function BeliefsPage() {
         title="Our core beliefs"
         intro="A summary of the beliefs Baptist churches commonly hold, grounded in Scripture."
         image={IMAGES.bible}
+        size="large"
       />
       <Section eyebrow="Foundations" title="Core doctrines">
         <BeliefGroup beliefs={CORE_DOCTRINES} />
