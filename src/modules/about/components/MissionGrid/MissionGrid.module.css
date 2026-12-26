@@ -33,13 +33,11 @@
 
 .card {
   padding: 2rem 1.5rem;
-  border: 1px solid var(--line);
-  border-top: 5px solid var(--accent);
   border-radius: 1rem;
   background: linear-gradient(
     to bottom,
     color-mix(in srgb, var(--accent) 9%, var(--white)),
-    var(--white) 60%
+    color-mix(in srgb, var(--accent) 3%, var(--white)) 60%
   );
   transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
 }

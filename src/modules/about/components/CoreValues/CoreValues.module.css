@@ -14,16 +14,14 @@
 
 .value {
   padding: 2rem 1.5rem;
-  border: 1px solid color-mix(in srgb, var(--white) 16%, transparent);
   border-radius: 1rem;
-  background: color-mix(in srgb, var(--white) 4%, transparent);
+  background: color-mix(in srgb, var(--white) 7%, transparent);
   text-align: center;
-  transition: transform 0.4s var(--ease), background-color 0.4s, border-color 0.4s;
+  transition: transform 0.4s var(--ease), background-color 0.4s;
 }
 
 .value:hover {
   transform: translateY(-8px);
-  border-color: var(--green);
   background: color-mix(in srgb, var(--green) 28%, transparent);
 }
 

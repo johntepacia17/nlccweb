@@ -9,7 +9,6 @@
 
 .step {
   padding: 1.5rem 1rem;
-  border-bottom: 5px solid var(--accent);
   border-radius: 1rem;
   background: var(--white);
   text-align: center;
