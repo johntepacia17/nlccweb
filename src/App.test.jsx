@@ -22,10 +22,10 @@ describe('App', () => {
 
   it.each([
     ['/', 'Welcome to New Life'],
-    ['/about', 'Who we are'],
-    ['/beliefs', 'Our core beliefs'],
-    ['/contact', 'Plan your visit'],
-    ['/nope', 'Page not found'],
+    ['/about', 'Who We Are'],
+    ['/beliefs', 'Our Core Beliefs'],
+    ['/contact', 'Plan Your Visit'],
+    ['/nope', 'Page Not Found'],
   ])('renders %s', async (route, heading) => {
     renderWithRouter(<App />, route);
     expect(await findPageHeading(heading)).toBeInTheDocument();
@@ -40,7 +40,7 @@ describe('App', () => {
     expect(within(nav).queryByRole('link', { name: 'Beliefs' })).not.toBeInTheDocument();
     await user.click(within(nav).getByRole('link', { name: 'About' }));
 
-    expect(await findPageHeading('Who we are')).toBeInTheDocument();
+    expect(await findPageHeading('Who We Are')).toBeInTheDocument();
     expect(document.title).toContain(CHURCH.name);
   });
 

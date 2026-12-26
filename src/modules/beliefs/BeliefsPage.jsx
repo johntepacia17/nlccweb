@@ -13,15 +13,15 @@ export default function BeliefsPage() {
     <>
       <PageHero
         eyebrow="What we believe"
-        title="Our core beliefs"
+        title="Our Core Beliefs"
         intro="A summary of the beliefs Baptist churches commonly hold, grounded in Scripture."
         image={IMAGES.bible}
         size="large"
       />
-      <Section eyebrow="Foundations" title="Core doctrines">
+      <Section eyebrow="Foundations" title="Core Doctrines">
         <BeliefGroup beliefs={CORE_DOCTRINES} />
       </Section>
-      <Section eyebrow="As Baptists" title="Baptist distinctives" tone="tint">
+      <Section eyebrow="As Baptists" title="Baptist Distinctives" tone="tint">
         <BeliefGroup beliefs={BAPTIST_DISTINCTIVES} />
       </Section>
       <VisitCta />

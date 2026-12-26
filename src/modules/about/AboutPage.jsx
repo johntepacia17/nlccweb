@@ -18,17 +18,17 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="About us"
-        title="Who we are"
+        title="Who We Are"
         intro="A church family in Mandaue City since 1996."
         image={IMAGES.pews}
       />
-      <Section eyebrow="Where we are going" title="Our vision" tone="tint">
+      <Section eyebrow="Where we are going" title="Our Vision" tone="tint">
         <VisionGrid />
       </Section>
-      <Section eyebrow="Why we exist" title="Our mission">
+      <Section eyebrow="Why we exist" title="Our Mission">
         <MissionGrid />
       </Section>
-      <Section eyebrow="What we value" title="Our core values" tone="dark">
+      <Section eyebrow="What we value" title="Our Core Values" tone="dark">
         <CoreValues />
       </Section>
       <Section
@@ -38,10 +38,10 @@ export default function AboutPage() {
       >
         <DisciplePath />
       </Section>
-      <Section eyebrow="How we serve" title="Organizational structure">
+      <Section eyebrow="How we serve" title="Organizational Structure">
         <OrgChart />
       </Section>
-      <Section eyebrow="Our journey" title="How we began" tone="tint">
+      <Section eyebrow="Our journey" title="How We Began" tone="tint">
         <Timeline events={TIMELINE} />
       </Section>
       <VisitCta />

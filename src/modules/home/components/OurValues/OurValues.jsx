@@ -4,7 +4,7 @@ import { CORE_VALUES } from '@modules/common/constants/identity';
 
 export function OurValues() {
   return (
-    <Section eyebrow="Why New Life" title="What we value">
+    <Section eyebrow="Why New Life" title="What We Value">
       <FeatureGrid items={CORE_VALUES} />
     </Section>
   );

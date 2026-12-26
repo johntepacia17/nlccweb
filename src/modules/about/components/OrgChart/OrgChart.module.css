@@ -133,6 +133,9 @@
 
 .group {
   margin: 2rem 0 0.75rem;
+  font-family: var(--font-body);
+  font-size: inherit;
+  line-height: inherit;
   padding-top: 1.5rem;
   border-top: 2px solid var(--green);
   width: 100%;

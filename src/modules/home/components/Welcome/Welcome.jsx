@@ -14,7 +14,7 @@ export function Welcome() {
         <div>
           <SectionHeading
             eyebrow="Welcome"
-            title="A church family centered on Christ"
+            title="A Church Family Centered on Christ"
             className={styles.heading}
           />
           <Reveal>

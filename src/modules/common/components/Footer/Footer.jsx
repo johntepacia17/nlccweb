@@ -38,7 +38,7 @@ export function Footer() {
           </ul>
         </nav>
         <div>
-          <p className={styles.title}>Connect with us</p>
+          <h2 className={styles.title}>Connect With Us</h2>
           <p>Have a question or planning to visit? We would love to hear from you.</p>
           <ul className={styles.links}>
             {CONNECT_LINKS.map(({ href, label }) => (

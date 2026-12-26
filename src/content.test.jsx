@@ -22,7 +22,7 @@ describe('church content', () => {
   it('shows the vision, values, classes and structure on About', async () => {
     renderWithRouter(<App />, '/about');
 
-    await heading('Organizational structure');
+    await heading('Organizational Structure');
     expect(screen.getAllByText(VISION).length).toBeGreaterThan(0);
     CORE_VALUES.forEach(({ title }) =>
       expect(screen.getByRole('heading', { name: title })).toBeInTheDocument(),
@@ -38,7 +38,7 @@ describe('church content', () => {
   it('shows the mission and core values on Home', async () => {
     renderWithRouter(<App />, '/');
 
-    await heading('Exalt God through…');
+    await heading('Exalt God Through…');
     expect(screen.getByText(SLOGAN)).toBeInTheDocument();
     CORE_VALUES.forEach(({ title }) =>
       expect(screen.getByRole('heading', { name: title })).toBeInTheDocument(),
@@ -48,7 +48,7 @@ describe('church content', () => {
   it('shows the four classes on Contact', async () => {
     renderWithRouter(<App />, '/contact');
 
-    await heading('Your next steps');
+    await heading('Your Next Steps');
     CLASSES.forEach(({ name }) =>
       expect(screen.getByRole('heading', { name })).toBeInTheDocument(),
     );

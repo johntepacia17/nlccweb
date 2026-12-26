@@ -55,7 +55,7 @@ export function OrgChart() {
       {OFFICES.map((office) => (
         <Box key={office.id} {...office} />
       ))}
-      <p className={styles.group}>Ministries under the Senior Pastor</p>
+      <h3 className={styles.group}>Ministries Under the Senior Pastor</h3>
       <ul className={styles.ministries}>
         {MINISTRIES.map((ministry) => (
           <li key={ministry.id}>

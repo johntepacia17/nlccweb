@@ -17,11 +17,11 @@ export default function ContactPage() {
     <>
       <PageHero
         eyebrow="Visit us"
-        title="Plan your visit"
+        title="Plan Your Visit"
         intro="New here? Come and say hello. We would love to meet you this Sunday."
         image={IMAGES.hills}
       />
-      <Section eyebrow="Join us" title="When and where">
+      <Section eyebrow="Join us" title="When and Where">
         <Reveal>
           <VisitDetails />
           <div className={styles.actions}>

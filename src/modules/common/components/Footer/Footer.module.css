@@ -30,7 +30,10 @@
 }
 
 .title {
+  font-family: var(--font-body);
+  font-size: inherit;
   font-weight: 600;
+  line-height: inherit;
   color: var(--white);
 }
 

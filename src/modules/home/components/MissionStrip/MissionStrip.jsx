@@ -8,7 +8,7 @@ import styles from './MissionStrip.module.css';
 
 export function MissionStrip() {
   return (
-    <Section eyebrow="Our mission" title="Exalt God through…" tone="dark">
+    <Section eyebrow="Our mission" title="Exalt God Through…" tone="dark">
       <ul className={styles.strip}>
         {MISSION.parts.map(({ id, title, text }, index) => (
           <li key={id} style={ministryColors(id)}>

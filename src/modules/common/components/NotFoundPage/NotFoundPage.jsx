@@ -4,12 +4,12 @@ import { IMAGES } from '@modules/common/constants/images';
 import { useDocumentTitle } from '@modules/common/hooks/useDocumentTitle';
 
 export function NotFoundPage() {
-  useDocumentTitle('Page not found');
+  useDocumentTitle('Page Not Found');
 
   return (
     <PageHero
       eyebrow="404"
-      title="Page not found"
+      title="Page Not Found"
       intro="The page you are looking for does not exist."
       image={IMAGES.hills}
     >

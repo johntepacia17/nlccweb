@@ -10,7 +10,7 @@ import styles from './NextSteps.module.css';
 
 export function NextSteps() {
   return (
-    <Section eyebrow="Grow with us" title="Your next steps" tone="tint">
+    <Section eyebrow="Grow with us" title="Your Next Steps" tone="tint">
       <ol className={styles.steps}>
         {CLASSES.map(({ id, number, name }, index) => (
           <li key={id} style={ministryColors(id)}>

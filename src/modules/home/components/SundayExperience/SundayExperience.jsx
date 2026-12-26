@@ -4,14 +4,14 @@ import { IMAGES } from '@modules/common/constants/images';
 import styles from './SundayExperience.module.css';
 
 const MOMENTS = [
-  { title: 'Christ-centered worship', text: 'We sing, pray and give thanks together, with our eyes on Jesus.', image: IMAGES.worship },
-  { title: 'Teaching from the Word', text: 'We open the Bible to hear what God says and live it out.', image: IMAGES.pulpit },
-  { title: 'A welcoming family', text: 'We make room for newcomers and help one another grow as disciples.', image: IMAGES.pews },
+  { title: 'Christ-Centered Worship', text: 'We sing, pray and give thanks together, with our eyes on Jesus.', image: IMAGES.worship },
+  { title: 'Teaching From the Word', text: 'We open the Bible to hear what God says and live it out.', image: IMAGES.pulpit },
+  { title: 'A Welcoming Family', text: 'We make room for newcomers and help one another grow as disciples.', image: IMAGES.pews },
 ];
 
 export function SundayExperience() {
   return (
-    <Section eyebrow="On Sunday" title="What you'll experience">
+    <Section eyebrow="On Sunday" title="What You'll Experience">
       <div className={styles.grid}>
         {MOMENTS.map((moment, index) => (
           <Reveal key={moment.title} delay={index * 0.12}>

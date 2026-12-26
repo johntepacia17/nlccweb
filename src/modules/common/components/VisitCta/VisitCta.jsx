@@ -8,7 +8,7 @@ export function VisitCta() {
   return (
     <Section tone="dark">
       <Reveal className={styles.cta}>
-        <h2>Come and worship with us</h2>
+        <h2>Come and Worship With Us</h2>
         <p>
           {CHURCH.service.label}, {CHURCH.service.time}. You are welcome just as you are.
         </p>

@@ -11,7 +11,7 @@ export class ErrorBoundary extends Component {
   render() {
     return this.state.hasError ? (
       <div className="container" role="alert">
-        <h1>Something went wrong</h1>
+        <h1>Something Went Wrong</h1>
         <p>Please reload the page.</p>
       </div>
     ) : (

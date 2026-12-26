@@ -18,7 +18,7 @@ export const SLIDES = [
   },
   {
     eyebrow: 'Our vision',
-    title: 'A family to belong to',
+    title: 'A Family to Belong To',
     intro: VISION,
     image: IMAGES.hills,
     action: { to: '/about', label: 'Who we are' },
