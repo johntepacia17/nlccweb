@@ -1,0 +1,1 @@
+export { SloganBand } from './SloganBand';

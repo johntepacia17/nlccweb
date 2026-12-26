@@ -1,4 +1,5 @@
 import { CHURCH } from '@modules/common/constants/church';
+import { VISION } from '@modules/common/constants/identity';
 import { IMAGES } from '@modules/common/constants/images';
 
 export const SLIDES = [
@@ -13,12 +14,13 @@ export const SLIDES = [
     eyebrow: 'What we believe',
     title: 'Rooted in God’s Word',
     intro: 'Scripture is our final authority for faith and life.',
-    image: IMAGES.bible,  },
+    image: IMAGES.bible,
+  },
   {
-    eyebrow: 'Who we are',
+    eyebrow: 'Our vision',
     title: 'A family to belong to',
-    intro: 'Grow together with others who are learning to follow Jesus.',
+    intro: VISION,
     image: IMAGES.hills,
-    action: { to: '/about', label: 'Our story' },
+    action: { to: '/about', label: 'Who we are' },
   },
 ];

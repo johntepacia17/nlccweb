@@ -1,0 +1,51 @@
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
+  gap: 1rem;
+  margin: 0 0 3rem;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  padding: 1.5rem 1rem;
+  border-bottom: 5px solid var(--accent);
+  border-radius: 1rem;
+  background: var(--white);
+  text-align: center;
+  transition: transform 0.4s var(--ease);
+}
+
+.step:hover {
+  transform: translateY(-6px);
+}
+
+.step p {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.step h3 {
+  margin: 0;
+}
+
+.badge {
+  display: inline-grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 0.75rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}

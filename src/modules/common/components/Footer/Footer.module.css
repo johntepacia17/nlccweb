@@ -44,6 +44,11 @@
   color: var(--white);
 }
 
+.vision {
+  font-size: 0.875rem;
+  font-style: italic;
+}
+
 .links {
   margin: 0;
   padding: 0;

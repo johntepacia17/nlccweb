@@ -1,0 +1,188 @@
+.loop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.circle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 13rem;
+  aspect-ratio: 1;
+  padding: 1rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  text-align: center;
+  box-shadow:
+    0 0 0 0.75rem color-mix(in srgb, var(--accent) 18%, transparent),
+    0 0 0 1.5rem color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.circle strong {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.circle span {
+  font-size: 0.875rem;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  width: 100%;
+  max-width: 26rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps > li {
+  position: relative;
+}
+
+/* Small screens: a down arrow between one class and the next. */
+.steps > li:not(:last-child)::after {
+  content: '↓';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  font-size: 1.75rem;
+  line-height: 3rem;
+  text-align: center;
+  color: var(--ink-muted);
+}
+
+.fill,
+.card {
+  height: 100%;
+}
+
+.card {
+  overflow: hidden;
+  border-radius: 1rem;
+  background: var(--white);
+  box-shadow: 0 1rem 2.5rem -1.5rem color-mix(in srgb, var(--ink) 40%, transparent);
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1.75rem 3rem -1.5rem color-mix(in srgb, var(--accent) 70%, transparent);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 1rem 1.25rem;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.head h3 {
+  margin: 0;
+}
+
+.head h3 span {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.topics {
+  margin: 0;
+  padding: 1rem 1.25rem 1.25rem 2.5rem;
+  font-size: 0.9375rem;
+}
+
+.topics li::marker {
+  font-weight: 700;
+}
+
+.arrow {
+  display: none;
+}
+
+@media (min-width: 64rem) {
+  .loop {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas:
+      'c1 edify c0'
+      'equip hub engage'
+      'c2 evangelize c3';
+    align-items: center;
+    justify-items: center;
+    gap: 1.5rem;
+  }
+
+  .hub {
+    grid-area: hub;
+  }
+
+  /* Lets each class take its own place around the hub. */
+  .steps {
+    display: contents;
+  }
+
+  .steps > li {
+    width: 100%;
+  }
+
+  .steps > li::after {
+    display: none;
+  }
+
+  .engage {
+    grid-area: engage;
+  }
+
+  .edify {
+    grid-area: edify;
+  }
+
+  .equip {
+    grid-area: equip;
+  }
+
+  .evangelize {
+    grid-area: evangelize;
+  }
+
+  .arrow {
+    display: block;
+    width: 9rem;
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .corner0 {
+    grid-area: c0;
+  }
+
+  .corner1 {
+    grid-area: c1;
+  }
+
+  .corner2 {
+    grid-area: c2;
+  }
+
+  .corner3 {
+    grid-area: c3;
+  }
+}

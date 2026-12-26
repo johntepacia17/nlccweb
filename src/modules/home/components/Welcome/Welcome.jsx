@@ -3,6 +3,7 @@ import { Reveal } from '@modules/common/components/Reveal';
 import { Section } from '@modules/common/components/Section';
 import { SectionHeading } from '@modules/common/components/SectionHeading';
 import { CHURCH } from '@modules/common/constants/church';
+import { VISION } from '@modules/common/constants/identity';
 import { IMAGES } from '@modules/common/constants/images';
 import styles from './Welcome.module.css';
 
@@ -26,11 +27,10 @@ export function Welcome() {
               {CHURCH.affiliation}.
             </p>
             <p>
-              Our desire is to be a church centered on God&apos;s Word, faithful in sharing the
-              gospel and caring for one another as family.
+              <strong>Our vision:</strong> {VISION}
             </p>
             <Button to="/about" variant="outline">
-              Our story
+              Who we are
             </Button>
           </Reveal>
         </div>

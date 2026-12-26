@@ -7,6 +7,7 @@ import { VisitDetails } from '@modules/common/components/VisitDetails';
 import { CHURCH } from '@modules/common/constants/church';
 import { IMAGES } from '@modules/common/constants/images';
 import { useDocumentTitle } from '@modules/common/hooks/useDocumentTitle';
+import { NextSteps } from './components/NextSteps';
 import styles from './ContactPage.module.css';
 
 export default function ContactPage() {
@@ -31,6 +32,7 @@ export default function ContactPage() {
           </div>
         </Reveal>
       </Section>
+      <NextSteps />
       <LocationMap />
     </>
   );

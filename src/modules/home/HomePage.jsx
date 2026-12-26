@@ -5,9 +5,11 @@ import { VisitDetails } from '@modules/common/components/VisitDetails';
 import { useDocumentTitle } from '@modules/common/hooks/useDocumentTitle';
 import { BeliefsPreview } from './components/BeliefsPreview';
 import { HeroSlider } from './components/HeroSlider';
+import { MissionStrip } from './components/MissionStrip';
+import { OurValues } from './components/OurValues';
+import { SloganBand } from './components/SloganBand';
 import { SundayExperience } from './components/SundayExperience';
 import { Welcome } from './components/Welcome';
-import { WhyNewLife } from './components/WhyNewLife';
 import { SLIDES } from './data/slides';
 
 export default function HomePage() {
@@ -16,6 +18,7 @@ export default function HomePage() {
   return (
     <>
       <HeroSlider slides={SLIDES} />
+      <SloganBand />
       <Section tone="tint">
         <VisitDetails />
       </Section>
@@ -23,7 +26,8 @@ export default function HomePage() {
       <Welcome />
       <BeliefsPreview />
       <SundayExperience />
-      <WhyNewLife />
+      <MissionStrip />
+      <OurValues />
       <VisitCta />
     </>
   );

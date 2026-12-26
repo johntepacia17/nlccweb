@@ -1,5 +1,6 @@
 import { Link } from 'react-router';
 import { CHURCH } from '@modules/common/constants/church';
+import { VISION } from '@modules/common/constants/identity';
 import { IMAGES } from '@modules/common/constants/images';
 import { NAV_LINKS } from '@modules/common/constants/navigation';
 import styles from './Footer.module.css';
@@ -17,6 +18,7 @@ export function Footer() {
           <img className={styles.logo} src={IMAGES.logo.src} alt={IMAGES.logo.alt} loading="lazy" />
           <p className={styles.brand}>{CHURCH.name}</p>
           <p>A Baptist church in {CHURCH.city}.</p>
+          <p className={styles.vision}>{VISION}</p>
         </div>
         <div>
           <p>

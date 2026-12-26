@@ -4,6 +4,14 @@
   --white: #ffffff;
   --green: #2f7d5b;
 
+  /* Ministry accents, from the church's organization chart. */
+  --exalt: #c8321f;
+  --engage: #6b3fa0;
+  --edify: #1f7a45;
+  --equip: #1769aa;
+  --evangelize: #f2b632;
+  --on-evangelize: var(--ink);
+
   --ink-muted: color-mix(in srgb, var(--ink) 72%, var(--white));
   --line: color-mix(in srgb, var(--ink) 14%, transparent);
   --tint: color-mix(in srgb, var(--green) 7%, var(--white));

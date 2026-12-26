@@ -28,6 +28,9 @@ npm run dev
 | Address, service time, map, Facebook link | `src/modules/common/constants/church.js` |
 | Menu links | `src/modules/common/constants/navigation.js` |
 | Photos | `src/modules/common/constants/images.js` and `public/images/` |
+| Vision, mission, core values | `src/modules/common/constants/identity.js` |
+| Commitment classes | `src/modules/common/constants/strategy.js` |
+| Organization chart | `src/modules/about/data/structure.js` |
 | Beliefs | `src/modules/beliefs/data/beliefs.js` |
 | History timeline | `src/modules/about/data/timeline.js` |
 | Colors and fonts | `src/styles/tokens.css` |
