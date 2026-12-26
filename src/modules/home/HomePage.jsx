@@ -22,12 +22,12 @@ export default function HomePage() {
       <Section tone="tint">
         <VisitDetails />
       </Section>
-      <LocationMap />
       <Welcome />
       <BeliefsPreview />
       <SundayExperience />
       <MissionStrip />
       <OurValues />
+      <LocationMap />
       <VisitCta />
     </>
   );
