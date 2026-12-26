@@ -32,6 +32,7 @@ npm run dev
 | Commitment classes | `src/modules/common/constants/strategy.js` |
 | Organization chart | `src/modules/about/data/structure.js` |
 | Beliefs | `src/modules/beliefs/data/beliefs.js` |
+| Statements of Faith | `src/modules/faith/data/statements.js` |
 | History timeline | `src/modules/about/data/timeline.js` |
 | Colors and fonts | `src/styles/tokens.css` |
 

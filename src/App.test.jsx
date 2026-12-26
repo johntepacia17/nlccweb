@@ -16,6 +16,7 @@ describe('App', () => {
         import('@modules/about/AboutPage'),
         import('@modules/beliefs/BeliefsPage'),
         import('@modules/contact/ContactPage'),
+        import('@modules/faith/FaithPage'),
       ]),
     60000,
   );
@@ -25,6 +26,7 @@ describe('App', () => {
     ['/about', 'Who We Are'],
     ['/beliefs', 'Our Core Beliefs'],
     ['/contact', 'Plan Your Visit'],
+    ['/statements-of-faith', 'Statements of Faith'],
     ['/nope', 'Page Not Found'],
   ])('renders %s', async (route, heading) => {
     renderWithRouter(<App />, route);

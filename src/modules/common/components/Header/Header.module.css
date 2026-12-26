@@ -104,7 +104,7 @@
   }
 }
 
-@media (min-width: 48rem) {
+@media (min-width: 56rem) {
   .brand {
     flex: none;
   }

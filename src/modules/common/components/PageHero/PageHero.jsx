@@ -31,9 +31,11 @@ export function PageHero({ eyebrow, title, intro, image, size = 'medium', childr
           {eyebrow}
         </motion.p>
         <motion.h1 variants={item}>{title}</motion.h1>
-        <motion.p className={styles.intro} variants={item}>
-          {intro}
-        </motion.p>
+        {intro ? (
+          <motion.p className={styles.intro} variants={item}>
+            {intro}
+          </motion.p>
+        ) : null}
         {children ? <motion.div variants={item}>{children}</motion.div> : null}
       </motion.div>
     </header>
