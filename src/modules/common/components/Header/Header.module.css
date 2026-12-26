@@ -2,8 +2,17 @@
   position: sticky;
   top: 0;
   z-index: 20;
-  background: color-mix(in srgb, var(--white) 92%, transparent);
   border-bottom: 1px solid var(--line);
+}
+
+/* The blur sits on a pseudo-element: on the header itself it would trap the
+   fixed-position menu inside the header's box. */
+.header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--white) 92%, transparent);
   backdrop-filter: blur(10px);
 }
 
@@ -35,23 +44,101 @@
 }
 
 .toggle {
-  padding: 0.4rem 1rem;
-  border: 1px solid var(--line);
-  border-radius: 999px;
+  position: relative;
+  z-index: 3;
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
   background: none;
-  font: inherit;
   color: var(--ink);
   cursor: pointer;
 }
 
-.nav {
-  display: none;
-  width: 100%;
-  padding-bottom: 1rem;
+/* Three bars that fold into a cross while the menu is open. */
+.burger,
+.burger::before,
+.burger::after {
+  display: block;
+  width: 1.5rem;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition:
+    transform 0.35s var(--ease),
+    background-color 0.2s;
 }
 
-.open {
-  display: block;
+.burger {
+  position: relative;
+}
+
+.burger::before,
+.burger::after {
+  content: '';
+  position: absolute;
+  left: 0;
+}
+
+.burger::before {
+  transform: translateY(-0.45rem);
+}
+
+.burger::after {
+  transform: translateY(0.45rem);
+}
+
+.toggle[aria-expanded='true'] .burger {
+  background: transparent;
+}
+
+.toggle[aria-expanded='true'] .burger::before {
+  transform: rotate(45deg);
+}
+
+.toggle[aria-expanded='true'] .burger::after {
+  transform: rotate(-45deg);
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  background: color-mix(in srgb, var(--ink) 45%, transparent);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.35s var(--ease),
+    visibility 0.35s;
+}
+
+.nav {
+  position: fixed;
+  inset: 0 0 0 auto;
+  z-index: 2;
+  width: min(20rem, 80vw);
+  padding: calc(var(--header-height) + 0.5rem) 1.5rem 2rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--white);
+  transform: translateX(100%);
+  visibility: hidden;
+  transition:
+    transform 0.35s var(--ease),
+    visibility 0.35s;
+}
+
+.backdrop.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.nav.open {
+  transform: none;
+  visibility: visible;
 }
 
 .list {
@@ -98,10 +185,6 @@
     width: 2.5rem;
     height: 2.5rem;
   }
-
-  .toggle {
-    padding-inline: 0.75rem;
-  }
 }
 
 @media (min-width: 56rem) {
@@ -109,14 +192,20 @@
     flex: none;
   }
 
-  .toggle {
+  .toggle,
+  .backdrop {
     display: none;
   }
 
   .nav {
-    display: block;
+    position: static;
     width: auto;
     padding: 0;
+    overflow: visible;
+    background: none;
+    transform: none;
+    visibility: visible;
+    transition: none;
   }
 
   .list {
