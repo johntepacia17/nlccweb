@@ -1,6 +1,4 @@
-import { Button } from '@modules/common/components/Button';
 import { FeatureGrid } from '@modules/common/components/FeatureGrid';
-import { Reveal } from '@modules/common/components/Reveal';
 import { Section } from '@modules/common/components/Section';
 
 const HIGHLIGHTS = [
@@ -13,9 +11,6 @@ export function BeliefsPreview() {
   return (
     <Section eyebrow="What we believe" title="Rooted in the Word of God" tone="tint">
       <FeatureGrid items={HIGHLIGHTS} />
-      <Reveal>
-        <Button to="/beliefs">Read our core beliefs</Button>
-      </Reveal>
     </Section>
   );
 }

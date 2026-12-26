@@ -24,7 +24,7 @@ export function HeroSlider({ slides }) {
             transition={{ duration: 0.9 }}
           >
             <PageHero {...hero} size="large">
-              <Button to={action.to}>{action.label}</Button>
+              {action ? <Button to={action.to}>{action.label}</Button> : null}
             </PageHero>
           </motion.div>
         </AnimatePresence>

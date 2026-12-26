@@ -37,10 +37,11 @@ describe('App', () => {
     await findPageHeading('Welcome to New Life');
 
     const nav = screen.getByRole('navigation', { name: 'Main' });
-    await user.click(within(nav).getByRole('link', { name: 'Beliefs' }));
+    expect(within(nav).queryByRole('link', { name: 'Beliefs' })).not.toBeInTheDocument();
+    await user.click(within(nav).getByRole('link', { name: 'About' }));
 
-    expect(await findPageHeading('Our core beliefs')).toBeInTheDocument();
-    expect(document.title).toBe(`Beliefs · ${CHURCH.name}`);
+    expect(await findPageHeading('Our story')).toBeInTheDocument();
+    expect(document.title).toContain(CHURCH.name);
   });
 
   it.each(['/', '/contact'])('embeds the map on %s', async (route) => {

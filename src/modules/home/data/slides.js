@@ -13,9 +13,7 @@ export const SLIDES = [
     eyebrow: 'What we believe',
     title: 'Rooted in God’s Word',
     intro: 'Scripture is our final authority for faith and life.',
-    image: IMAGES.bible,
-    action: { to: '/beliefs', label: 'Our beliefs' },
-  },
+    image: IMAGES.bible,  },
   {
     eyebrow: 'Who we are',
     title: 'A family to belong to',
